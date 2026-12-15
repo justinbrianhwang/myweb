@@ -36,7 +36,7 @@ Each page has an overview, research directions, tools and a reading list.
 
 **Profile** — Introduce, The people who made me, Schedule, Skills & Tools & Education, Experience, Awards & Certificates, Pupils and Co-researchers, plus school pages under `pages/education/`.
 
-**Research notes** — CS Deadlines, Conference Tier, CS Journals, Overleaf / LaTeX, Engineering Paper Writing, Open Problems and coursework notes.
+**Research notes** — CS Deadlines, Conference Tier, CS Journals, Overleaf / LaTeX, Engineering Paper Writing, Educational Resources, Open Problems and coursework notes.
 
 ## Design
 
