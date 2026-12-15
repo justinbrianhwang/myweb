@@ -24,7 +24,7 @@ function createSidebar() {
   sidebar.innerHTML = `
     <div class="sidebar-header">
       <div class="sidebar-avatar">
-        <img src="${basePath}assets/favicon.png" alt="Sunjun Hwang" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+        <img src="${basePath}assets/logo-white.png" alt="Sunjun Hwang" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
         <div class="avatar-fallback"><i class="fas fa-user"></i></div>
       </div>
     </div>
